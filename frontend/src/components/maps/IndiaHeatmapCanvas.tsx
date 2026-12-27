@@ -701,12 +701,14 @@ export function IndiaHeatmapCanvas({
                     <feDropShadow dx="0" dy="0" stdDeviation="2.5" floodColor="#32D9F0" floodOpacity="0.18" />
                   </filter>
 
-                  {/* Tactile terrain grain + balanced directional lighting */}
+                  {/* Tactile terrain grain, S-curve tonal contrast, shadows & crisp highlights */}
                   <filter id="india-terrain-fx" x="-5%" y="-5%" width="110%" height="110%">
-                    <feComponentTransfer in="SourceGraphic" result="tonedBase">
-                      <feFuncR type="linear" slope="0.82" />
-                      <feFuncG type="linear" slope="0.82" />
-                      <feFuncB type="linear" slope="0.85" />
+                    <feColorMatrix type="saturate" values="1.28" in="SourceGraphic" result="satBase" />
+                    {/* S-curve tonal contrast: deeper shadows, rich midtones, clean highlights */}
+                    <feComponentTransfer in="satBase" result="tonedBase">
+                      <feFuncR type="table" tableValues="0 0.04 0.16 0.38 0.68 0.91 1" />
+                      <feFuncG type="table" tableValues="0 0.04 0.16 0.38 0.68 0.91 1" />
+                      <feFuncB type="table" tableValues="0 0.04 0.17 0.40 0.70 0.93 1" />
                     </feComponentTransfer>
                     <feTurbulence
                       type="fractalNoise"
@@ -717,25 +719,32 @@ export function IndiaHeatmapCanvas({
                     />
                     <feColorMatrix
                       type="matrix"
-                      values="0 0 0 0 0.85  0 0 0 0 0.92  0 0 0 0 1  0 0 0 0.12 0"
+                      values="0 0 0 0 0.9  0 0 0 0 0.95  0 0 0 0 1  0 0 0 0.10 0"
                       in="noise"
                       result="softGrain"
                     />
                     <feComposite in="softGrain" in2="SourceAlpha" operator="in" result="clippedGrain" />
                     <feBlend in="tonedBase" in2="clippedGrain" mode="overlay" result="textured" />
 
-                    {/* Subtle top-left atmospheric light matching oceanic BG */}
-                    <feDiffuseLighting
+                    {/* Crisp directional specular highlights without washing out shadows */}
+                    <feSpecularLighting
                       in="SourceAlpha"
-                      surfaceScale="1.0"
-                      diffuseConstant="0.10"
-                      lightingColor="#7DD3FC"
-                      result="lightMap"
+                      surfaceScale="1.6"
+                      specularConstant="0.28"
+                      specularExponent="20"
+                      lightingColor="#BAE6FD"
+                      result="specMap"
                     >
-                      <feDistantLight azimuth="225" elevation="50" />
-                    </feDiffuseLighting>
-                    <feComposite in="lightMap" in2="SourceAlpha" operator="in" result="clippedLight" />
-                    <feBlend in="textured" in2="clippedLight" mode="soft-light" />
+                      <feDistantLight azimuth="225" elevation="48" />
+                    </feSpecularLighting>
+                    <feColorMatrix
+                      type="matrix"
+                      values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.28 0"
+                      in="specMap"
+                      result="softSpec"
+                    />
+                    <feComposite in="softSpec" in2="SourceAlpha" operator="in" result="clippedSpec" />
+                    <feBlend in="textured" in2="clippedSpec" mode="screen" />
                   </filter>
                 </defs>
 
@@ -752,7 +761,7 @@ export function IndiaHeatmapCanvas({
                           key={poly.key}
                           d={poly.pathD}
                           fill={poly.fill}
-                          fillOpacity={isSelected ? 0.94 : matchesSearch ? 0.88 : 0.76}
+                          fillOpacity={isSelected ? 1 : matchesSearch ? 0.98 : 0.96}
                           stroke={
                             isSelected
                               ? '#FFFFFF'

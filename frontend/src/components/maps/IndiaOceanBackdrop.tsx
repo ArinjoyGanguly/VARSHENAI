@@ -19,7 +19,7 @@ function OceanWaveModel({ reducedMotion }: { reducedMotion: boolean }) {
     box.getSize(size);
 
     const maxDim = Math.max(size.x, size.y, size.z) || 1;
-    const scale = 8.5 / maxDim;
+    const scale = 11.0 / maxDim;
 
     scene.traverse((obj) => {
       if ((obj as THREE.Mesh).isMesh) {
@@ -93,7 +93,7 @@ export function IndiaOceanBackdrop() {
       {webglOk ? (
         <Canvas
           dpr={[1, 1.5]}
-          camera={{ position: [0, 0, 4.6], fov: 45, near: 0.1, far: 40 }}
+          camera={{ position: [0, 0, 6.5], fov: 48, near: 0.1, far: 40 }}
           gl={{ antialias: true, powerPreference: 'high-performance', alpha: true }}
         >
           <color attach="background" args={['#050E1E']} />
