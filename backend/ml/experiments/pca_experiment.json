@@ -1,0 +1,443 @@
+{
+  "model_key": "pca",
+  "model_version": "pca-v1-20261220",
+  "algorithm": "PCA",
+  "dataset_version": "sha256:feb8ba8432b4",
+  "district_count": 728,
+  "feature_columns": [
+    "jan_mean_mm",
+    "feb_mean_mm",
+    "mar_mean_mm",
+    "apr_mean_mm",
+    "may_mean_mm",
+    "jun_mean_mm",
+    "jul_mean_mm",
+    "aug_mean_mm",
+    "sep_mean_mm",
+    "oct_mean_mm",
+    "nov_mean_mm",
+    "dec_mean_mm",
+    "sw_monsoon_mean_daily_mm",
+    "winter_mean_daily_mm",
+    "post_monsoon_mean_daily_mm",
+    "mean_annual_rainfall_mm",
+    "period_std_mm",
+    "rainfall_cv",
+    "mean_departure_pct",
+    "std_departure_pct",
+    "dry_day_ratio"
+  ],
+  "trained_at_utc": "2026-12-20T12:04:32.022238+00:00",
+  "observation_period": "2021-01-01 to 2026-12-15",
+  "model_parameters": {
+    "n_components": 21
+  },
+  "metrics": {
+    "n_components_total": 21,
+    "pc1_explained_variance": 0.3834,
+    "pc2_explained_variance": 0.2092,
+    "cumulative_variance_2d": 0.5926,
+    "cumulative_variance_3d": 0.7244,
+    "explained_variance_ratio": [
+      0.3834,
+      0.2092,
+      0.1318,
+      0.0918,
+      0.0646,
+      0.0452,
+      0.0189,
+      0.0129,
+      0.012,
+      0.0069,
+      0.006,
+      0.004,
+      0.0034,
+      0.0029,
+      0.0024,
+      0.0018,
+      0.0014,
+      0.0011,
+      0.0003,
+      0.0,
+      0.0
+    ],
+    "cumulative_explained_variance": [
+      0.3834,
+      0.5926,
+      0.7244,
+      0.8162,
+      0.8808,
+      0.9259,
+      0.9448,
+      0.9577,
+      0.9697,
+      0.9766,
+      0.9826,
+      0.9867,
+      0.99,
+      0.9929,
+      0.9953,
+      0.9972,
+      0.9986,
+      0.9997,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "top_loadings": {
+      "PC1": [
+        {
+          "feature": "mean_annual_rainfall_mm",
+          "loading": 0.3366,
+          "abs_loading": 0.3366
+        },
+        {
+          "feature": "jun_mean_mm",
+          "loading": 0.3028,
+          "abs_loading": 0.3028
+        },
+        {
+          "feature": "dry_day_ratio",
+          "loading": -0.3028,
+          "abs_loading": 0.3028
+        },
+        {
+          "feature": "may_mean_mm",
+          "loading": 0.2953,
+          "abs_loading": 0.2953
+        },
+        {
+          "feature": "sw_monsoon_mean_daily_mm",
+          "loading": 0.2937,
+          "abs_loading": 0.2937
+        },
+        {
+          "feature": "period_std_mm",
+          "loading": 0.2883,
+          "abs_loading": 0.2883
+        },
+        {
+          "feature": "aug_mean_mm",
+          "loading": 0.2719,
+          "abs_loading": 0.2719
+        },
+        {
+          "feature": "apr_mean_mm",
+          "loading": 0.2543,
+          "abs_loading": 0.2543
+        },
+        {
+          "feature": "oct_mean_mm",
+          "loading": 0.2518,
+          "abs_loading": 0.2518
+        },
+        {
+          "feature": "rainfall_cv",
+          "loading": -0.227,
+          "abs_loading": 0.227
+        },
+        {
+          "feature": "jul_mean_mm",
+          "loading": 0.2209,
+          "abs_loading": 0.2209
+        },
+        {
+          "feature": "mar_mean_mm",
+          "loading": 0.2145,
+          "abs_loading": 0.2145
+        },
+        {
+          "feature": "sep_mean_mm",
+          "loading": 0.1852,
+          "abs_loading": 0.1852
+        },
+        {
+          "feature": "post_monsoon_mean_daily_mm",
+          "loading": 0.1701,
+          "abs_loading": 0.1701
+        },
+        {
+          "feature": "feb_mean_mm",
+          "loading": 0.109,
+          "abs_loading": 0.109
+        },
+        {
+          "feature": "nov_mean_mm",
+          "loading": 0.0852,
+          "abs_loading": 0.0852
+        },
+        {
+          "feature": "winter_mean_daily_mm",
+          "loading": 0.08,
+          "abs_loading": 0.08
+        },
+        {
+          "feature": "dec_mean_mm",
+          "loading": 0.0794,
+          "abs_loading": 0.0794
+        },
+        {
+          "feature": "mean_departure_pct",
+          "loading": -0.0365,
+          "abs_loading": 0.0365
+        },
+        {
+          "feature": "jan_mean_mm",
+          "loading": 0.0355,
+          "abs_loading": 0.0355
+        },
+        {
+          "feature": "std_departure_pct",
+          "loading": -0.026,
+          "abs_loading": 0.026
+        }
+      ],
+      "PC2": [
+        {
+          "feature": "jan_mean_mm",
+          "loading": 0.3893,
+          "abs_loading": 0.3893
+        },
+        {
+          "feature": "winter_mean_daily_mm",
+          "loading": 0.3703,
+          "abs_loading": 0.3703
+        },
+        {
+          "feature": "dec_mean_mm",
+          "loading": 0.3216,
+          "abs_loading": 0.3216
+        },
+        {
+          "feature": "nov_mean_mm",
+          "loading": 0.31,
+          "abs_loading": 0.31
+        },
+        {
+          "feature": "feb_mean_mm",
+          "loading": 0.28,
+          "abs_loading": 0.28
+        },
+        {
+          "feature": "post_monsoon_mean_daily_mm",
+          "loading": 0.2731,
+          "abs_loading": 0.2731
+        },
+        {
+          "feature": "sep_mean_mm",
+          "loading": -0.2714,
+          "abs_loading": 0.2714
+        },
+        {
+          "feature": "jul_mean_mm",
+          "loading": -0.2377,
+          "abs_loading": 0.2377
+        },
+        {
+          "feature": "sw_monsoon_mean_daily_mm",
+          "loading": -0.2337,
+          "abs_loading": 0.2337
+        },
+        {
+          "feature": "mar_mean_mm",
+          "loading": 0.2147,
+          "abs_loading": 0.2147
+        },
+        {
+          "feature": "aug_mean_mm",
+          "loading": -0.1991,
+          "abs_loading": 0.1991
+        },
+        {
+          "feature": "oct_mean_mm",
+          "loading": 0.145,
+          "abs_loading": 0.145
+        },
+        {
+          "feature": "jun_mean_mm",
+          "loading": -0.1272,
+          "abs_loading": 0.1272
+        },
+        {
+          "feature": "apr_mean_mm",
+          "loading": 0.1264,
+          "abs_loading": 0.1264
+        },
+        {
+          "feature": "period_std_mm",
+          "loading": -0.1201,
+          "abs_loading": 0.1201
+        },
+        {
+          "feature": "rainfall_cv",
+          "loading": -0.0836,
+          "abs_loading": 0.0836
+        },
+        {
+          "feature": "std_departure_pct",
+          "loading": 0.066,
+          "abs_loading": 0.066
+        },
+        {
+          "feature": "mean_annual_rainfall_mm",
+          "loading": -0.0648,
+          "abs_loading": 0.0648
+        },
+        {
+          "feature": "mean_departure_pct",
+          "loading": 0.0526,
+          "abs_loading": 0.0526
+        },
+        {
+          "feature": "dry_day_ratio",
+          "loading": -0.0471,
+          "abs_loading": 0.0471
+        },
+        {
+          "feature": "may_mean_mm",
+          "loading": 0.0129,
+          "abs_loading": 0.0129
+        }
+      ],
+      "PC3": [
+        {
+          "feature": "feb_mean_mm",
+          "loading": 0.3919,
+          "abs_loading": 0.3919
+        },
+        {
+          "feature": "nov_mean_mm",
+          "loading": -0.3918,
+          "abs_loading": 0.3918
+        },
+        {
+          "feature": "post_monsoon_mean_daily_mm",
+          "loading": -0.3822,
+          "abs_loading": 0.3822
+        },
+        {
+          "feature": "mar_mean_mm",
+          "loading": 0.3457,
+          "abs_loading": 0.3457
+        },
+        {
+          "feature": "dec_mean_mm",
+          "loading": -0.3317,
+          "abs_loading": 0.3317
+        },
+        {
+          "feature": "oct_mean_mm",
+          "loading": -0.2735,
+          "abs_loading": 0.2735
+        },
+        {
+          "feature": "winter_mean_daily_mm",
+          "loading": 0.2544,
+          "abs_loading": 0.2544
+        },
+        {
+          "feature": "apr_mean_mm",
+          "loading": 0.2486,
+          "abs_loading": 0.2486
+        },
+        {
+          "feature": "std_departure_pct",
+          "loading": 0.192,
+          "abs_loading": 0.192
+        },
+        {
+          "feature": "mean_departure_pct",
+          "loading": 0.1902,
+          "abs_loading": 0.1902
+        },
+        {
+          "feature": "sep_mean_mm",
+          "loading": -0.1132,
+          "abs_loading": 0.1132
+        },
+        {
+          "feature": "jun_mean_mm",
+          "loading": 0.0835,
+          "abs_loading": 0.0835
+        },
+        {
+          "feature": "jan_mean_mm",
+          "loading": 0.0815,
+          "abs_loading": 0.0815
+        },
+        {
+          "feature": "period_std_mm",
+          "loading": -0.07,
+          "abs_loading": 0.07
+        },
+        {
+          "feature": "aug_mean_mm",
+          "loading": 0.0642,
+          "abs_loading": 0.0642
+        },
+        {
+          "feature": "dry_day_ratio",
+          "loading": 0.0601,
+          "abs_loading": 0.0601
+        },
+        {
+          "feature": "may_mean_mm",
+          "loading": 0.0567,
+          "abs_loading": 0.0567
+        },
+        {
+          "feature": "rainfall_cv",
+          "loading": 0.0199,
+          "abs_loading": 0.0199
+        },
+        {
+          "feature": "sw_monsoon_mean_daily_mm",
+          "loading": 0.0128,
+          "abs_loading": 0.0128
+        },
+        {
+          "feature": "mean_annual_rainfall_mm",
+          "loading": 0.0074,
+          "abs_loading": 0.0074
+        },
+        {
+          "feature": "jul_mean_mm",
+          "loading": 0.0013,
+          "abs_loading": 0.0013
+        }
+      ]
+    },
+    "kmeans_cluster_comparison": [
+      {
+        "cluster_id": 0,
+        "cluster_label": "Moderate Rainfall \u00b7 SW Monsoon-Concentrated",
+        "district_count": 444,
+        "mean_pc1": -1.2586,
+        "mean_pc2": -0.6878
+      },
+      {
+        "cluster_id": 1,
+        "cluster_label": "High Rainfall",
+        "district_count": 148,
+        "mean_pc1": 4.1181,
+        "mean_pc2": -0.1545
+      },
+      {
+        "cluster_id": 2,
+        "cluster_label": "Moderate Rainfall \u00b7 Strong Post-Monsoon Share",
+        "district_count": 87,
+        "mean_pc1": 0.1475,
+        "mean_pc2": 4.1817
+      },
+      {
+        "cluster_id": 3,
+        "cluster_label": "Moderate Rainfall \u00b7 SW Monsoon-Concentrated",
+        "district_count": 49,
+        "mean_pc1": -1.2955,
+        "mean_pc2": -0.7255
+      }
+    ],
+    "interpretation_note": "Principal components represent statistical covariance across district rainfall profiles (2021-01-01 to 2026-12-15) and do not directly establish physical causality."
+  },
+  "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\pca"
+}

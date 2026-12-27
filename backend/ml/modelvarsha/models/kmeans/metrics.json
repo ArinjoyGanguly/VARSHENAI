@@ -1,0 +1,119 @@
+{
+  "model_name": "KMeans",
+  "dataset": "IMD District-wise Daily CSV Profiles (728 Districts, Aug 19 - Dec 15, 2026)",
+  "limitation_note": "Covers 118 days (late monsoon & post-monsoon 2026) rather than a full 12-month cycle.",
+  "num_districts": 728,
+  "features": [
+    "mean_daily_actual",
+    "std_daily_actual",
+    "p95_daily_actual",
+    "max_daily_actual",
+    "mean_daily_normal",
+    "mean_departure_mm",
+    "mean_departure_pct_clipped",
+    "wet_day_fraction",
+    "heavy_rain_days",
+    "max_consec_dry_days",
+    "max_consec_wet_days",
+    "late_monsoon_mean_mm",
+    "post_monsoon_mean_mm"
+  ],
+  "selected_k": 3,
+  "selected_silhouette_score": 0.2921,
+  "selected_davies_bouldin_index": 1.3133,
+  "k_search_results": [
+    {
+      "k": 2,
+      "inertia": 5965.51,
+      "silhouette_score": 0.3318,
+      "davies_bouldin_index": 1.1782
+    },
+    {
+      "k": 3,
+      "inertia": 4755.45,
+      "silhouette_score": 0.2921,
+      "davies_bouldin_index": 1.3133
+    },
+    {
+      "k": 4,
+      "inertia": 4107.94,
+      "silhouette_score": 0.2695,
+      "davies_bouldin_index": 1.3449
+    },
+    {
+      "k": 5,
+      "inertia": 3663.46,
+      "silhouette_score": 0.2406,
+      "davies_bouldin_index": 1.3041
+    },
+    {
+      "k": 6,
+      "inertia": 3410.12,
+      "silhouette_score": 0.1988,
+      "davies_bouldin_index": 1.4533
+    },
+    {
+      "k": 7,
+      "inertia": 3157.38,
+      "silhouette_score": 0.2049,
+      "davies_bouldin_index": 1.383
+    },
+    {
+      "k": 8,
+      "inertia": 2991.71,
+      "silhouette_score": 0.2097,
+      "davies_bouldin_index": 1.3656
+    },
+    {
+      "k": 9,
+      "inertia": 2801.36,
+      "silhouette_score": 0.2139,
+      "davies_bouldin_index": 1.3787
+    },
+    {
+      "k": 10,
+      "inertia": 2673.09,
+      "silhouette_score": 0.1985,
+      "davies_bouldin_index": 1.3639
+    }
+  ],
+  "cluster_profiles": [
+    {
+      "cluster_id": 0,
+      "num_districts": 295,
+      "mean_daily_actual": 3.57,
+      "max_daily_actual": 57.087,
+      "mean_departure_mm": -1.01,
+      "wet_day_fraction": 0.246,
+      "heavy_rain_days": 0.366,
+      "max_consec_dry_days": 30.698,
+      "late_monsoon_mean_mm": 6.558,
+      "post_monsoon_mean_mm": 1.857
+    },
+    {
+      "cluster_id": 1,
+      "num_districts": 321,
+      "mean_daily_actual": 1.302,
+      "max_daily_actual": 34.63,
+      "mean_departure_mm": -1.17,
+      "wet_day_fraction": 0.103,
+      "heavy_rain_days": 0.087,
+      "max_consec_dry_days": 60.368,
+      "late_monsoon_mean_mm": 2.951,
+      "post_monsoon_mean_mm": 0.356
+    },
+    {
+      "cluster_id": 2,
+      "num_districts": 112,
+      "mean_daily_actual": 5.816,
+      "max_daily_actual": 112.903,
+      "mean_departure_mm": 1.929,
+      "wet_day_fraction": 0.254,
+      "heavy_rain_days": 2.214,
+      "max_consec_dry_days": 39.286,
+      "late_monsoon_mean_mm": 12.507,
+      "post_monsoon_mean_mm": 1.98
+    }
+  ],
+  "training_seconds": 1.16
+}

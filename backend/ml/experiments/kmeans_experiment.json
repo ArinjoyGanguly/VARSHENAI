@@ -1,0 +1,534 @@
+{
+  "model_key": "kmeans",
+  "model_version": "kmeans-v1-20261220",
+  "algorithm": "KMeans",
+  "dataset_version": "sha256:feb8ba8432b4",
+  "district_count": 728,
+  "feature_columns": [
+    "mean_annual_rainfall_mm",
+    "sw_monsoon_mean_daily_mm",
+    "winter_mean_daily_mm",
+    "pre_monsoon_mean_daily_mm",
+    "post_monsoon_mean_daily_mm",
+    "sw_monsoon_share",
+    "rainfall_cv",
+    "dry_day_ratio",
+    "within_period_trend_slope",
+    "extreme_departure_freq"
+  ],
+  "trained_at_utc": "2026-12-20T12:04:22.649776+00:00",
+  "observation_period": "2021-01-01 to 2026-12-15",
+  "model_parameters": {
+    "algorithm": "lloyd",
+    "copy_x": true,
+    "init": "k-means++",
+    "max_iter": 300,
+    "n_clusters": 4,
+    "n_init": 20,
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "metrics": {
+    "selected_k": 4,
+    "silhouette_score": 0.4323,
+    "inertia": 3454.83,
+    "elbow_and_silhouette_analysis": [
+      {
+        "k": 2,
+        "inertia": 5188.46,
+        "silhouette_score": 0.3599
+      },
+      {
+        "k": 3,
+        "inertia": 4217.51,
+        "silhouette_score": 0.4001
+      },
+      {
+        "k": 4,
+        "inertia": 3454.83,
+        "silhouette_score": 0.4323
+      },
+      {
+        "k": 5,
+        "inertia": 2981.26,
+        "silhouette_score": 0.3065
+      },
+      {
+        "k": 6,
+        "inertia": 2648.56,
+        "silhouette_score": 0.279
+      },
+      {
+        "k": 7,
+        "inertia": 2340.85,
+        "silhouette_score": 0.2972
+      },
+      {
+        "k": 8,
+        "inertia": 2163.97,
+        "silhouette_score": 0.2993
+      }
+    ],
+    "pca_2d_explained_variance_ratio": [
+      0.4165,
+      0.2306
+    ],
+    "cluster_profiles": [
+      {
+        "cluster_id": 0,
+        "label": "Moderate Rainfall \u00b7 SW Monsoon-Concentrated",
+        "description": "Period mean 2.83 mm/day (SW Monsoon 6.86 mm/day, Post-Monsoon 0.90 mm/day), monsoon concentration 81.2%, CV 3.13, dry-day share 80.9%.",
+        "district_count": 444,
+        "centroid_means": {
+          "period_mean_daily_mm": 2.8257,
+          "mean_annual_rainfall_mm": 914.7942,
+          "sw_monsoon_mean_daily_mm": 6.8605,
+          "winter_mean_daily_mm": 0.3009,
+          "pre_monsoon_mean_daily_mm": 0.9619,
+          "post_monsoon_mean_daily_mm": 0.897,
+          "sw_monsoon_share": 0.812,
+          "rainfall_cv": 3.1316,
+          "dry_day_ratio": 0.8095,
+          "extreme_departure_freq": 0.5212
+        },
+        "top_states": {
+          "UTTAR PRADESH": 75,
+          "MADHYA PRADESH": 47,
+          "BIHAR": 37,
+          "RAJASTHAN": 32,
+          "GUJARAT": 29
+        }
+      },
+      {
+        "cluster_id": 1,
+        "label": "High Rainfall",
+        "description": "Period mean 6.32 mm/day (SW Monsoon 13.01 mm/day, Post-Monsoon 2.43 mm/day), monsoon concentration 68.4%, CV 2.12, dry-day share 64.5%.",
+        "district_count": 148,
+        "centroid_means": {
+          "period_mean_daily_mm": 6.3171,
+          "mean_annual_rainfall_mm": 2033.9086,
+          "sw_monsoon_mean_daily_mm": 13.012,
+          "winter_mean_daily_mm": 0.6768,
+          "pre_monsoon_mean_daily_mm": 4.8704,
+          "post_monsoon_mean_daily_mm": 2.4264,
+          "sw_monsoon_share": 0.6844,
+          "rainfall_cv": 2.1187,
+          "dry_day_ratio": 0.6453,
+          "extreme_departure_freq": 0.5964
+        },
+        "top_states": {
+          "ASSAM": 29,
+          "ARUNACHAL PRADESH": 15,
+          "WEST BENGAL": 13,
+          "KERALA": 11,
+          "MEGHALAYA": 11
+        }
+      },
+      {
+        "cluster_id": 2,
+        "label": "Moderate Rainfall \u00b7 Strong Post-Monsoon Share",
+        "description": "Period mean 3.36 mm/day (SW Monsoon 3.68 mm/day, Post-Monsoon 4.37 mm/day), monsoon concentration 37.2%, CV 2.61, dry-day share 75.9%.",
+        "district_count": 87,
+        "centroid_means": {
+          "period_mean_daily_mm": 3.3601,
+          "mean_annual_rainfall_mm": 967.4871,
+          "sw_monsoon_mean_daily_mm": 3.685,
+          "winter_mean_daily_mm": 1.4339,
+          "pre_monsoon_mean_daily_mm": 1.9553,
+          "post_monsoon_mean_daily_mm": 4.3728,
+          "sw_monsoon_share": 0.372,
+          "rainfall_cv": 2.6101,
+          "dry_day_ratio": 0.7588,
+          "extreme_departure_freq": 0.7182
+        },
+        "top_states": {
+          "TAMIL NADU": 38,
+          "JAMMU & KASHMIR": 19,
+          "KARNATAKA": 9,
+          "ANDHRA PRADESH": 8,
+          "HIMACHAL PRADESH": 5
+        }
+      },
+      {
+        "cluster_id": 3,
+        "label": "Moderate Rainfall \u00b7 SW Monsoon-Concentrated",
+        "description": "Period mean 3.45 mm/day (SW Monsoon 6.94 mm/day, Post-Monsoon 1.46 mm/day), monsoon concentration 77.8%, CV 3.14, dry-day share 81.2%.",
+        "district_count": 49,
+        "centroid_means": {
+          "period_mean_daily_mm": 3.4531,
+          "mean_annual_rainfall_mm": 406.5245,
+          "sw_monsoon_mean_daily_mm": 6.9431,
+          "winter_mean_daily_mm": 0.0,
+          "pre_monsoon_mean_daily_mm": 0.0,
+          "post_monsoon_mean_daily_mm": 1.4642,
+          "sw_monsoon_share": 0.7777,
+          "rainfall_cv": 3.1368,
+          "dry_day_ratio": 0.8121,
+          "extreme_departure_freq": 0.8084
+        },
+        "top_states": {
+          "ANDHRA PRADESH": 9,
+          "TELANGANA": 6,
+          "MADHYA PRADESH": 5,
+          "CHHATTISGARH": 5,
+          "JHARKHAND": 4
+        }
+      }
+    ],
+    "observation_window_note": "Clusters reflect observed district behavior during 2021-01-01 to 2026-12-15 (late SW Monsoon and Post-Monsoon). Full annual/winter regimes require multi-year datasets."
+  },
+  "state_cluster_summary": [
+    {
+      "state_name": "ANDAMAN & NICOBAR ISLANDS",
+      "cluster_id": 1,
+      "district_count": 1
+    },
+    {
+      "state_name": "ANDAMAN & NICOBAR ISLANDS",
+      "cluster_id": 2,
+      "district_count": 1
+    },
+    {
+      "state_name": "ANDAMAN & NICOBAR ISLANDS",
+      "cluster_id": 3,
+      "district_count": 1
+    },
+    {
+      "state_name": "ANDHRA PRADESH",
+      "cluster_id": 0,
+      "district_count": 9
+    },
+    {
+      "state_name": "ANDHRA PRADESH",
+      "cluster_id": 2,
+      "district_count": 8
+    },
+    {
+      "state_name": "ANDHRA PRADESH",
+      "cluster_id": 3,
+      "district_count": 9
+    },
+    {
+      "state_name": "ARUNACHAL PRADESH",
+      "cluster_id": 1,
+      "district_count": 15
+    },
+    {
+      "state_name": "ARUNACHAL PRADESH",
+      "cluster_id": 2,
+      "district_count": 1
+    },
+    {
+      "state_name": "ASSAM",
+      "cluster_id": 0,
+      "district_count": 2
+    },
+    {
+      "state_name": "ASSAM",
+      "cluster_id": 1,
+      "district_count": 29
+    },
+    {
+      "state_name": "ASSAM",
+      "cluster_id": 3,
+      "district_count": 2
+    },
+    {
+      "state_name": "BIHAR",
+      "cluster_id": 0,
+      "district_count": 37
+    },
+    {
+      "state_name": "BIHAR",
+      "cluster_id": 1,
+      "district_count": 1
+    },
+    {
+      "state_name": "CHANDIGARH",
+      "cluster_id": 0,
+      "district_count": 1
+    },
+    {
+      "state_name": "CHHATTISGARH",
+      "cluster_id": 0,
+      "district_count": 27
+    },
+    {
+      "state_name": "CHHATTISGARH",
+      "cluster_id": 3,
+      "district_count": 5
+    },
+    {
+      "state_name": "DADRA & NAGAR HAVELI",
+      "cluster_id": 1,
+      "district_count": 1
+    },
+    {
+      "state_name": "DAMAN & DIU",
+      "cluster_id": 0,
+      "district_count": 2
+    },
+    {
+      "state_name": "DELHI",
+      "cluster_id": 0,
+      "district_count": 10
+    },
+    {
+      "state_name": "GOA",
+      "cluster_id": 1,
+      "district_count": 2
+    },
+    {
+      "state_name": "GUJARAT",
+      "cluster_id": 0,
+      "district_count": 29
+    },
+    {
+      "state_name": "GUJARAT",
+      "cluster_id": 1,
+      "district_count": 1
+    },
+    {
+      "state_name": "GUJARAT",
+      "cluster_id": 3,
+      "district_count": 3
+    },
+    {
+      "state_name": "HARYANA",
+      "cluster_id": 0,
+      "district_count": 22
+    },
+    {
+      "state_name": "HIMACHAL PRADESH",
+      "cluster_id": 0,
+      "district_count": 3
+    },
+    {
+      "state_name": "HIMACHAL PRADESH",
+      "cluster_id": 1,
+      "district_count": 4
+    },
+    {
+      "state_name": "HIMACHAL PRADESH",
+      "cluster_id": 2,
+      "district_count": 5
+    },
+    {
+      "state_name": "JAMMU & KASHMIR",
+      "cluster_id": 2,
+      "district_count": 19
+    },
+    {
+      "state_name": "JAMMU & KASHMIR",
+      "cluster_id": 3,
+      "district_count": 1
+    },
+    {
+      "state_name": "JHARKHAND",
+      "cluster_id": 0,
+      "district_count": 20
+    },
+    {
+      "state_name": "JHARKHAND",
+      "cluster_id": 3,
+      "district_count": 4
+    },
+    {
+      "state_name": "KARNATAKA",
+      "cluster_id": 0,
+      "district_count": 14
+    },
+    {
+      "state_name": "KARNATAKA",
+      "cluster_id": 1,
+      "district_count": 6
+    },
+    {
+      "state_name": "KARNATAKA",
+      "cluster_id": 2,
+      "district_count": 9
+    },
+    {
+      "state_name": "KARNATAKA",
+      "cluster_id": 3,
+      "district_count": 2
+    },
+    {
+      "state_name": "KERALA",
+      "cluster_id": 1,
+      "district_count": 11
+    },
+    {
+      "state_name": "KERALA",
+      "cluster_id": 2,
+      "district_count": 2
+    },
+    {
+      "state_name": "KERALA",
+      "cluster_id": 3,
+      "district_count": 1
+    },
+    {
+      "state_name": "LADAKH",
+      "cluster_id": 0,
+      "district_count": 1
+    },
+    {
+      "state_name": "LADAKH",
+      "cluster_id": 2,
+      "district_count": 1
+    },
+    {
+      "state_name": "LAKSHADWEEP",
+      "cluster_id": 2,
+      "district_count": 1
+    },
+    {
+      "state_name": "MADHYA PRADESH",
+      "cluster_id": 0,
+      "district_count": 47
+    },
+    {
+      "state_name": "MADHYA PRADESH",
+      "cluster_id": 3,
+      "district_count": 5
+    },
+    {
+      "state_name": "MAHARASHTRA",
+      "cluster_id": 0,
+      "district_count": 28
+    },
+    {
+      "state_name": "MAHARASHTRA",
+      "cluster_id": 1,
+      "district_count": 6
+    },
+    {
+      "state_name": "MAHARASHTRA",
+      "cluster_id": 3,
+      "district_count": 2
+    },
+    {
+      "state_name": "MANIPUR",
+      "cluster_id": 0,
+      "district_count": 6
+    },
+    {
+      "state_name": "MANIPUR",
+      "cluster_id": 1,
+      "district_count": 3
+    },
+    {
+      "state_name": "MEGHALAYA",
+      "cluster_id": 1,
+      "district_count": 11
+    },
+    {
+      "state_name": "MIZORAM",
+      "cluster_id": 1,
+      "district_count": 8
+    },
+    {
+      "state_name": "NAGALAND",
+      "cluster_id": 1,
+      "district_count": 11
+    },
+    {
+      "state_name": "ODISHA",
+      "cluster_id": 0,
+      "district_count": 17
+    },
+    {
+      "state_name": "ODISHA",
+      "cluster_id": 1,
+      "district_count": 9
+    },
+    {
+      "state_name": "ODISHA",
+      "cluster_id": 3,
+      "district_count": 4
+    },
+    {
+      "state_name": "PUDUCHERRY",
+      "cluster_id": 1,
+      "district_count": 1
+    },
+    {
+      "state_name": "PUDUCHERRY",
+      "cluster_id": 2,
+      "district_count": 2
+    },
+    {
+      "state_name": "PUDUCHERRY",
+      "cluster_id": 3,
+      "district_count": 1
+    },
+    {
+      "state_name": "PUNJAB",
+      "cluster_id": 0,
+      "district_count": 22
+    },
+    {
+      "state_name": "RAJASTHAN",
+      "cluster_id": 0,
+      "district_count": 32
+    },
+    {
+      "state_name": "RAJASTHAN",
+      "cluster_id": 3,
+      "district_count": 1
+    },
+    {
+      "state_name": "SIKKIM",
+      "cluster_id": 3,
+      "district_count": 2
+    },
+    {
+      "state_name": "TAMIL NADU",
+      "cluster_id": 2,
+      "district_count": 38
+    },
+    {
+      "state_name": "TELANGANA",
+      "cluster_id": 0,
+      "district_count": 27
+    },
+    {
+      "state_name": "TELANGANA",
+      "cluster_id": 3,
+      "district_count": 6
+    },
+    {
+      "state_name": "TRIPURA",
+      "cluster_id": 1,
+      "district_count": 8
+    },
+    {
+      "state_name": "UTTAR PRADESH",
+      "cluster_id": 0,
+      "district_count": 75
+    },
+    {
+      "state_name": "UTTARAKHAND",
+      "cluster_id": 0,
+      "district_count": 6
+    },
+    {
+      "state_name": "UTTARAKHAND",
+      "cluster_id": 1,
+      "district_count": 7
+    },
+    {
+      "state_name": "WEST BENGAL",
+      "cluster_id": 0,
+      "district_count": 7
+    },
+    {
+      "state_name": "WEST BENGAL",
+      "cluster_id": 1,
+      "district_count": 13
+    }
+  ],
+  "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\kmeans"
+}

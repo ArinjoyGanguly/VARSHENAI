@@ -1,0 +1,74 @@
+{
+  "authority": "India Meteorological Department (IMD)",
+  "reference": "IMD Standardized Departure Percentage Classification",
+  "notes": "IMD defines departure = ((Actual - Normal) / Normal) * 100. Source-provided category codes are stored separately from independently calculated categories.",
+  "categories": [
+    {
+      "code": "LE",
+      "name": "Large Excess",
+      "min_departure_pct": 60.0,
+      "max_departure_pct": null,
+      "inclusive_min": true,
+      "inclusive_max": false,
+      "description": "Rainfall departure of +60% or more above normal"
+    },
+    {
+      "code": "E",
+      "name": "Excess",
+      "min_departure_pct": 20.0,
+      "max_departure_pct": 60.0,
+      "inclusive_min": true,
+      "inclusive_max": false,
+      "description": "Rainfall departure from +20% up to +59%"
+    },
+    {
+      "code": "N",
+      "name": "Normal",
+      "min_departure_pct": -19.9999,
+      "max_departure_pct": 20.0,
+      "inclusive_min": true,
+      "inclusive_max": false,
+      "description": "Rainfall departure from -19% to +19%"
+    },
+    {
+      "code": "D",
+      "name": "Deficient",
+      "min_departure_pct": -59.9999,
+      "max_departure_pct": -19.9999,
+      "inclusive_min": true,
+      "inclusive_max": false,
+      "description": "Rainfall departure from -20% to -59%"
+    },
+    {
+      "code": "LD",
+      "name": "Large Deficient",
+      "min_departure_pct": -99.9999,
+      "max_departure_pct": -59.9999,
+      "inclusive_min": true,
+      "inclusive_max": false,
+      "description": "Rainfall departure from -60% to -99%"
+    },
+    {
+      "code": "NR",
+      "name": "No Rain",
+      "min_departure_pct": -100.0,
+      "max_departure_pct": -99.9999,
+      "inclusive_min": true,
+      "inclusive_max": false,
+      "description": "Recorded zero rainfall (0.0 mm) with -100% departure when normal > 0"
+    }
+  ],
+  "special_codes": {
+    "ND": "No Data / Missing Observation (normal > 0 or unrecorded station status; not treated as 0.0 mm dry day)"
+  },
+  "wet_dry_thresholds_mm": {
+    "imd_rainy_day_mm": 2.5,
+    "wet_day_mm": 2.5,
+    "dry_day_max_mm": 2.5,
+    "trace_rain_mm": 0.1,
+    "heavy_rainfall_mm": 64.5,
+    "very_heavy_rainfall_mm": 115.6,
+    "extremely_heavy_rainfall_mm": 204.5,
+    "physically_plausible_daily_max_mm": 1200.0
+  }
+}

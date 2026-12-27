@@ -1,0 +1,310 @@
+{
+  "total_imd_districts": 728,
+  "matched_districts": 669,
+  "unmatched_districts": 59,
+  "match_rate_pct": 91.9,
+  "status_breakdown": {
+    "exact": 549,
+    "fuzzy_same_state": 68,
+    "unmatched": 59,
+    "alias": 43,
+    "alias_reverse": 9
+  },
+  "unmatched_records": [
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "ANAKAPALLI",
+      "district_code": "andhra_pradesh__anakapalli"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "ANNAMAYYA DISTRICT",
+      "district_code": "andhra_pradesh__annamayya_district"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "BAPATLA",
+      "district_code": "andhra_pradesh__bapatla"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "DR B R AMBEDKAR KONASEEMA",
+      "district_code": "andhra_pradesh__dr_b_r_ambedkar_konaseema"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "ELURU",
+      "district_code": "andhra_pradesh__eluru"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "KAKINADA",
+      "district_code": "andhra_pradesh__kakinada"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "NANDYAL",
+      "district_code": "andhra_pradesh__nandyal"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "NTR DISTRICT",
+      "district_code": "andhra_pradesh__ntr_district"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "PALNADU",
+      "district_code": "andhra_pradesh__palnadu"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "PARVATHIPURAM MANYAM",
+      "district_code": "andhra_pradesh__parvathipuram_manyam"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "SRI ALLURI SITHARAMARAJU DISTRICT",
+      "district_code": "andhra_pradesh__sri_alluri_sitharamaraju_district"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "SRI SATHYASAI DISTRICT",
+      "district_code": "andhra_pradesh__sri_sathyasai_district"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "TIRUPATI",
+      "district_code": "andhra_pradesh__tirupati"
+    },
+    {
+      "state_norm": "ANDHRA PRADESH",
+      "district_name_imd": "YSR DISTRICT",
+      "district_code": "andhra_pradesh__ysr_district"
+    },
+    {
+      "state_norm": "ASSAM",
+      "district_name_imd": "BAJALI",
+      "district_code": "assam__bajali"
+    },
+    {
+      "state_norm": "ASSAM",
+      "district_name_imd": "TAMULPUR",
+      "district_code": "assam__tamulpur"
+    },
+    {
+      "state_norm": "CHHATTISGARH",
+      "district_name_imd": "KHAIRAGARH-CHHUIKHADAN-GANDAI",
+      "district_code": "chhattisgarh__khairagarh_chhuikhadan_gandai"
+    },
+    {
+      "state_norm": "CHHATTISGARH",
+      "district_name_imd": "MANENDRAGARH-CHIRMIRI-BHARATPUR",
+      "district_code": "chhattisgarh__manendragarh_chirmiri_bharatpur"
+    },
+    {
+      "state_norm": "CHHATTISGARH",
+      "district_name_imd": "MOHALA-MANPUR-CHOWKI",
+      "district_code": "chhattisgarh__mohala_manpur_chowki"
+    },
+    {
+      "state_norm": "CHHATTISGARH",
+      "district_name_imd": "SAKTI",
+      "district_code": "chhattisgarh__sakti"
+    },
+    {
+      "state_norm": "CHHATTISGARH",
+      "district_name_imd": "SARANGARH-BILAIGARH",
+      "district_code": "chhattisgarh__sarangarh_bilaigarh"
+    },
+    {
+      "state_norm": "GUJARAT",
+      "district_name_imd": "BOTAD",
+      "district_code": "gujarat__botad"
+    },
+    {
+      "state_norm": "GUJARAT",
+      "district_name_imd": "DANGS",
+      "district_code": "gujarat__dangs"
+    },
+    {
+      "state_norm": "GUJARAT",
+      "district_name_imd": "KHERA",
+      "district_code": "gujarat__khera"
+    },
+    {
+      "state_norm": "HARYANA",
+      "district_name_imd": "CHARKHI DADRI",
+      "district_code": "haryana__charkhi_dadri"
+    },
+    {
+      "state_norm": "JAMMU & KASHMIR",
+      "district_name_imd": "RIASI",
+      "district_code": "jammu_and_kashmir__riasi"
+    },
+    {
+      "state_norm": "JHARKHAND",
+      "district_name_imd": "EAST SINGHBHUM",
+      "district_code": "jharkhand__east_singhbhum"
+    },
+    {
+      "state_norm": "JHARKHAND",
+      "district_name_imd": "KODERMA",
+      "district_code": "jharkhand__koderma"
+    },
+    {
+      "state_norm": "JHARKHAND",
+      "district_name_imd": "SARAIKELA",
+      "district_code": "jharkhand__saraikela"
+    },
+    {
+      "state_norm": "JHARKHAND",
+      "district_name_imd": "WEST SINGHBHUM",
+      "district_code": "jharkhand__west_singhbhum"
+    },
+    {
+      "state_norm": "KARNATAKA",
+      "district_name_imd": "BANGLORE URBAN",
+      "district_code": "karnataka__banglore_urban"
+    },
+    {
+      "state_norm": "KARNATAKA",
+      "district_name_imd": "VIJAYANAGARA",
+      "district_code": "karnataka__vijayanagara"
+    },
+    {
+      "state_norm": "KERALA",
+      "district_name_imd": "PATTANAMITTIA",
+      "district_code": "kerala__pattanamittia"
+    },
+    {
+      "state_norm": "KERALA",
+      "district_name_imd": "TRISHUR",
+      "district_code": "kerala__trishur"
+    },
+    {
+      "state_norm": "LADAKH",
+      "district_name_imd": "LEH AND LADAKH",
+      "district_code": "ladakh__leh_and_ladakh"
+    },
+    {
+      "state_norm": "MADHYA PRADESH",
+      "district_name_imd": "AGAR-MALWA",
+      "district_code": "madhya_pradesh__agar_malwa"
+    },
+    {
+      "state_norm": "MADHYA PRADESH",
+      "district_name_imd": "KHANDWA",
+      "district_code": "madhya_pradesh__khandwa"
+    },
+    {
+      "state_norm": "MADHYA PRADESH",
+      "district_name_imd": "KHARGONE",
+      "district_code": "madhya_pradesh__khargone"
+    },
+    {
+      "state_norm": "MADHYA PRADESH",
+      "district_name_imd": "NIMACH",
+      "district_code": "madhya_pradesh__nimach"
+    },
+    {
+      "state_norm": "MADHYA PRADESH",
+      "district_name_imd": "VIDESHA",
+      "district_code": "madhya_pradesh__videsha"
+    },
+    {
+      "state_norm": "MAHARASHTRA",
+      "district_name_imd": "CHHATRAPATI SAMBHAJINAGAR",
+      "district_code": "maharashtra__chhatrapati_sambhajinagar"
+    },
+    {
+      "state_norm": "MAHARASHTRA",
+      "district_name_imd": "SUBURBAN MUMBAI",
+      "district_code": "maharashtra__suburban_mumbai"
+    },
+    {
+      "state_norm": "ODISHA",
+      "district_name_imd": "BAUDA",
+      "district_code": "odisha__bauda"
+    },
+    {
+      "state_norm": "ODISHA",
+      "district_name_imd": "DEOGARH",
+      "district_code": "odisha__deogarh"
+    },
+    {
+      "state_norm": "ODISHA",
+      "district_name_imd": "NUAPARHA",
+      "district_code": "odisha__nuaparha"
+    },
+    {
+      "state_norm": "ODISHA",
+      "district_name_imd": "RAYAGARHA",
+      "district_code": "odisha__rayagarha"
+    },
+    {
+      "state_norm": "PUDUCHERRY",
+      "district_name_imd": "YANAM",
+      "district_code": "puducherry__yanam"
+    },
+    {
+      "state_norm": "PUNJAB",
+      "district_name_imd": "SBS NAGAR",
+      "district_code": "punjab__sbs_nagar"
+    },
+    {
+      "state_norm": "RAJASTHAN",
+      "district_name_imd": "DHOLPUR",
+      "district_code": "rajasthan__dholpur"
+    },
+    {
+      "state_norm": "SIKKIM",
+      "district_name_imd": "PAKYONG",
+      "district_code": "sikkim__pakyong"
+    },
+    {
+      "state_norm": "SIKKIM",
+      "district_name_imd": "SORENG",
+      "district_code": "sikkim__soreng"
+    },
+    {
+      "state_norm": "TAMIL NADU",
+      "district_name_imd": "NILGIRI",
+      "district_code": "tamil_nadu__nilgiri"
+    },
+    {
+      "state_norm": "TAMIL NADU",
+      "district_name_imd": "TUTICORIN",
+      "district_code": "tamil_nadu__tuticorin"
+    },
+    {
+      "state_norm": "TELANGANA",
+      "district_name_imd": "B. KOTHAGUDEM",
+      "district_code": "telangana__b_kothagudem"
+    },
+    {
+      "state_norm": "TELANGANA",
+      "district_name_imd": "HANUMAKONDA",
+      "district_code": "telangana__hanumakonda"
+    },
+    {
+      "state_norm": "TELANGANA",
+      "district_name_imd": "J. BHUPALPALLY",
+      "district_code": "telangana__j_bhupalpally"
+    },
+    {
+      "state_norm": "TELANGANA",
+      "district_name_imd": "JOGULAMBA GADWAL",
+      "district_code": "telangana__jogulamba_gadwal"
+    },
+    {
+      "state_norm": "TELANGANA",
+      "district_name_imd": "M. MALKAJGIRI",
+      "district_code": "telangana__m_malkajgiri"
+    },
+    {
+      "state_norm": "TELANGANA",
+      "district_name_imd": "Y. BHUVANAGIRI",
+      "district_code": "telangana__y_bhuvanagiri"
+    }
+  ]
+}

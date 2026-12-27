@@ -1,0 +1,8 @@
+dataset_id,dataset_name,source,coverage,frequency,spatial_level,format,main_variables,use_in_varsha_ai,access_notes
+D01,IMD DistrictWise Daily Rainfall,NWIC/IMD,portal current series,daily,district,CSV,State; District; Date; Actual rainfall; Normal rainfall; Departure; Category,primary dashboard and district trend,Download with included script or portal
+D02,IMD Daily Gridded Rainfall 1 degree,IMD Pune,1901-2024,daily,grid 1 degree,NetCDF/binary,rainfall_mm,long-term trend and extreme event analysis,select year files on IMD page
+D03,IMD Daily Gridded Rainfall 0.25 degree,IMD via Google Earth Engine,1901-2025,daily,grid 0.25 degree,Earth Engine ImageCollection,rainfall_mm,district spatial aggregation and map layers,requires Earth Engine access
+D04,CHIRPS Daily,Climate Hazards Center UCSB,1981-near present,daily,grid 0.05 degree,GeoTIFF/NetCDF/EE,rainfall_mm,drought and rainfall anomaly cross-check,download subset or use Earth Engine
+D05,ERA5-Land,Copernicus ECMWF,1950-present,hourly/monthly,grid ~9 km,NetCDF/GRIB,2m temperature; soil water; precipitation; evaporation,climate covariates and soil moisture context,CDS account and subset request
+D06,SoilGrids,ISRIC,global static soil maps,static,grid 250 m,GeoTIFF/REST,pH; SOC; sand; silt; clay; bulk density,agriculture/soil context,download only India area and selected depths
+D07,Historical district daily rainfall,India Data Portal/India-WRIS,2009-2023,daily,district,CSV,actual rainfall and district/state identifiers,long-history district analysis,resource metadata indicates approx 225.2 MiB; download via portal

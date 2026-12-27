@@ -1,0 +1,84 @@
+{
+  "model_name": "IsolationForest",
+  "dataset": "IMD Gridded 0.25-deg NetCDF Spatio-Temporal Features (2021-2025)",
+  "features": [
+    "rain_t",
+    "roll_mean_7d",
+    "roll_mean_30d",
+    "roll_std_7d",
+    "consec_dry_days",
+    "consec_wet_days",
+    "climatology_doy_mean",
+    "rainfall_departure_mm",
+    "spatial_neighbor_mean_t",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_samples": 4096,
+    "contamination": 0.02,
+    "random_state": 42
+  },
+  "overall": {
+    "total_observations": 8910380,
+    "total_anomalies": 185461,
+    "anomaly_proportion": 0.02081,
+    "anomaly_pct": 2.081
+  },
+  "by_split": {
+    "train_2021_2023": {
+      "total_observations": 5286660,
+      "anomaly_count": 105734,
+      "anomaly_proportion": 0.02,
+      "anomaly_pct": 2.0
+    },
+    "val_2024": {
+      "total_observations": 1816824,
+      "anomaly_count": 39277,
+      "anomaly_proportion": 0.02162,
+      "anomaly_pct": 2.162
+    },
+    "test_2025": {
+      "total_observations": 1806896,
+      "anomaly_count": 40450,
+      "anomaly_proportion": 0.02239,
+      "anomaly_pct": 2.239
+    }
+  },
+  "category_counts": {
+    "Unusually Heavy Rainfall": 100695,
+    "Abnormal Pattern": 83139,
+    "Unusually Dry Period": 1627
+  },
+  "category_profiles": [
+    {
+      "anomaly_category": "Abnormal Pattern",
+      "count": 83139,
+      "mean_rain_mm": 14.220999717712402,
+      "max_rain_mm": 64.4800033569336,
+      "mean_departure_mm": -9.550000190734863,
+      "mean_consec_dry_days": 26.034000396728516,
+      "mean_consec_wet_days": 10.545999526977539
+    },
+    {
+      "anomaly_category": "Unusually Dry Period",
+      "count": 1627,
+      "mean_rain_mm": 0.01600000075995922,
+      "max_rain_mm": 2.433000087738037,
+      "mean_departure_mm": -5.6620001792907715,
+      "mean_consec_dry_days": 533.8900146484375,
+      "mean_consec_wet_days": 0.0
+    },
+    {
+      "anomaly_category": "Unusually Heavy Rainfall",
+      "count": 100695,
+      "mean_rain_mm": 77.4219970703125,
+      "max_rain_mm": 979.14501953125,
+      "mean_departure_mm": 63.04800033569336,
+      "mean_consec_dry_days": 0.0,
+      "mean_consec_wet_days": 6.0289998054504395
+    }
+  ],
+  "training_seconds": 755.12
+}

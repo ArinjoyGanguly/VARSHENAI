@@ -1,0 +1,113 @@
+{
+  "generated_at_utc": "2026-12-20T12:10:00.102365+00:00",
+  "models": [
+    {
+      "model_key": "isolation_forest",
+      "algorithm": "IsolationForest",
+      "purpose": "Unsupervised District Rainfall Anomaly Detection",
+      "task_family": "Unsupervised Anomaly Detection",
+      "status": "ready",
+      "model_version": "iforest-v1-20261220",
+      "dataset_version": "sha256:feb8ba8432b4",
+      "trained_at_utc": "2026-12-20T12:03:10.313894+00:00",
+      "sample_counts": {
+        "train": 728173,
+        "test": 327443
+      },
+      "primary_metrics": {
+        "contamination": 0.05,
+        "test_anomaly_rate_pct": 4.82,
+        "test_heavy_rain_capture_pct": 92.27
+      },
+      "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\isolation_forest"
+    },
+    {
+      "model_key": "kmeans",
+      "algorithm": "KMeans",
+      "purpose": "District Rainfall Behaviour Clustering",
+      "task_family": "Unsupervised Clustering",
+      "status": "ready",
+      "model_version": "kmeans-v1-20261220",
+      "dataset_version": "sha256:feb8ba8432b4",
+      "trained_at_utc": "2026-12-20T12:04:22.649776+00:00",
+      "sample_counts": {
+        "districts": 728
+      },
+      "primary_metrics": {
+        "selected_k": 4,
+        "silhouette_score": 0.4323,
+        "inertia": 3454.83
+      },
+      "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\kmeans"
+    },
+    {
+      "model_key": "random_forest",
+      "algorithm": "RandomForestClassifier",
+      "purpose": "Rainfall Departure Category Classification (5 Classes)",
+      "task_family": "Supervised Multi-Class Classification",
+      "status": "ready",
+      "model_version": "rf-cls-v1-20261220",
+      "dataset_version": "sha256:feb8ba8432b4",
+      "trained_at_utc": "2026-12-20T12:05:48.366309+00:00",
+      "sample_counts": {
+        "train": 329385,
+        "validation": 97720,
+        "test": 126829
+      },
+      "primary_metrics": {
+        "test_accuracy": 0.4392,
+        "test_macro_f1": 0.2955,
+        "baseline_majority_accuracy": 0.3698,
+        "baseline_majority_macro_f1": 0.108,
+        "geo_holdout_macro_f1": 0.3301
+      },
+      "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\random_forest"
+    },
+    {
+      "model_key": "xgboost",
+      "algorithm": "XGBRegressor",
+      "purpose": "Next-Day & 7-Day District Rainfall Estimation",
+      "task_family": "Supervised Time-Series Regression",
+      "status": "ready",
+      "model_version": "xgb-pred-v2-20261220",
+      "dataset_version": "sha256:feb8ba8432b4",
+      "trained_at_utc": "2026-12-20T12:09:59.816910+00:00",
+      "sample_counts": {
+        "train": 727506,
+        "validation": 243390,
+        "test": 325710
+      },
+      "primary_metrics": {
+        "1d_test_mae_mm": 3.8498,
+        "1d_test_rmse_mm": 9.6362,
+        "1d_test_r2": 0.1146,
+        "1d_persistence_rmse_mm": 10.4674,
+        "1d_climatology_rmse_mm": 10.5841,
+        "7d_test_rmse_mm": 38.5707,
+        "30d_test_rmse_mm": 97.7991,
+        "30d_status": "ready"
+      },
+      "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\xgboost"
+    },
+    {
+      "model_key": "pca",
+      "algorithm": "PCA",
+      "purpose": "Regional Rainfall Pattern Discovery & Projection",
+      "task_family": "Unsupervised Dimensionality Reduction",
+      "status": "ready",
+      "model_version": "pca-v1-20261220",
+      "dataset_version": "sha256:feb8ba8432b4",
+      "trained_at_utc": "2026-12-20T12:04:32.022238+00:00",
+      "sample_counts": {
+        "districts": 728
+      },
+      "primary_metrics": {
+        "pc1_explained_variance": 0.3834,
+        "pc2_explained_variance": 0.2092,
+        "cumulative_variance_2d": 0.5926
+      },
+      "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\pca"
+    }
+  ],
+  "metric_compatibility_note": "Each model solves a distinct task family (anomaly detection, clustering, classification, regression, dimensionality reduction); metrics are compared strictly against task-appropriate baselines."
+}

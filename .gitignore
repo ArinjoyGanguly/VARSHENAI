@@ -1,0 +1,28 @@
+# Secrets & environment
+.env
+.env.local
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Large databases & raw/processed binary data (>50-100MB GitHub limits; reproducible via run_pipeline)
+backend/data/varshaai.db*
+backend/data/raw/
+backend/data/processed/parquet/
+datasets/starter_pack/VARSHA_AI_Dataset_Pack/01_IMD_District_Rainfall/*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db

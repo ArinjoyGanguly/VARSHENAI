@@ -1,0 +1,59 @@
+{
+  "model_name": "XGBRegressor",
+  "dataset": "IMD Gridded 0.25-deg NetCDF (2021-2025)",
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "val_years": [
+    2024
+  ],
+  "test_years": [
+    2025
+  ],
+  "train_rows": 5286660,
+  "val_rows": 1816824,
+  "test_rows": 1806896,
+  "best_iteration": 52,
+  "hyperparameters": {
+    "n_estimators": 600,
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 20,
+    "reg_lambda": 2.0,
+    "tree_method": "hist",
+    "early_stopping_rounds": 30,
+    "random_state": 42
+  },
+  "train_metrics": {
+    "mae": 3.5011,
+    "rmse": 8.9595,
+    "r2": 0.3767,
+    "wet_day_mae": 11.1,
+    "wet_day_rmse": 19.4681,
+    "heavy_rain_mae": 68.2399,
+    "heavy_rain_rmse": 77.8688
+  },
+  "val_metrics": {
+    "mae": 3.6587,
+    "rmse": 9.996,
+    "r2": 0.2736,
+    "wet_day_mae": 12.4188,
+    "wet_day_rmse": 22.46,
+    "heavy_rain_mae": 76.4014,
+    "heavy_rain_rmse": 87.6881
+  },
+  "test_metrics": {
+    "mae": 3.7935,
+    "rmse": 9.9586,
+    "r2": 0.2206,
+    "wet_day_mae": 12.2397,
+    "wet_day_rmse": 21.4567,
+    "heavy_rain_mae": 78.4278,
+    "heavy_rain_rmse": 86.4535
+  },
+  "training_seconds": 41.65
+}

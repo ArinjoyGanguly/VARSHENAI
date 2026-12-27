@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #050914;
+  --color-deep-navy: #081626;
+  --color-cyan-accent: #32D9F0;
+  --color-emerald-accent: #20D6A0;
+  --color-atmos-blue: #437CFF;
+  --color-frost-white: #F4F8FC;
+  --color-muted-slate: #91A5BA;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #050914;
+    color: #F4F8FC;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #050914;
+    color: #F4F8FC;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #050914;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(145, 165, 186, 0.22);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(50, 217, 240, 0.35);
+  }
+}
+
+/* Atmospheric glassmorphism & ghost-shader surface utilities */
+.glass-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(8, 22, 38, 0.56) 0%,
+    rgba(5, 9, 20, 0.72) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(244, 248, 252, 0.095);
+  box-shadow: inset 0 1px 0 0 rgba(244, 248, 252, 0.06);
+}
+
+.glass-surface-hover {
+  transition: border-color 0.28s ease, transform 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+}
+
+.glass-surface-hover:hover {
+  border-color: rgba(50, 217, 240, 0.32);
+  box-shadow:
+    0 16px 44px -18px rgba(50, 217, 240, 0.2),
+    inset 0 1px 0 0 rgba(244, 248, 252, 0.12);
+}
+
+.ghost-card {
+  position: relative;
+  background: linear-gradient(
+    155deg,
+    rgba(11, 27, 46, 0.56) 0%,
+    rgba(5, 9, 20, 0.78) 65%,
+    rgba(8, 22, 38, 0.62) 100%
+  );
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(244, 248, 252, 0.085);
+  overflow: hidden;
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ghost-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(50, 217, 240, 0.45) 35%,
+    rgba(32, 214, 160, 0.45) 65%,
+    transparent 100%
+  );
+  opacity: 0.45;
+  transition: opacity 0.3s ease;
+}
+
+.ghost-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(50, 217, 240, 0.32);
+  box-shadow: 0 20px 48px -20px rgba(50, 217, 240, 0.24);
+}
+
+.ghost-card:hover::before {
+  opacity: 0.95;
+}
+
+.glass-nav {
+  background: rgba(5, 9, 20, 0.74);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(244, 248, 252, 0.08);
+}
+
+.atmos-grid {
+  background-image:
+    linear-gradient(to right, rgba(145, 165, 186, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(145, 165, 186, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.atmos-radial-glow {
+  background:
+    radial-gradient(60% 50% at 50% 0%, rgba(67, 124, 255, 0.12) 0%, transparent 70%),
+    radial-gradient(45% 40% at 80% 25%, rgba(50, 217, 240, 0.08) 0%, transparent 65%),
+    radial-gradient(40% 35% at 20% 75%, rgba(32, 214, 160, 0.06) 0%, transparent 65%);
+}
+
+/* Flowing CSS ghost gradient mist for secondary landing bands */
+@keyframes ghost-flutter {
+  0%, 100% {
+    transform: translate3d(-4%, -2%, 0) scale(1) rotate(0deg);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(4%, 3%, 0) scale(1.08) rotate(3deg);
+    opacity: 0.85;
+  }
+}
+
+.ghost-aurora-ribbon {
+  animation: ghost-flutter 14s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes subtle-pulse {
+  0%, 100% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+.animate-subtle-pulse {
+  animation: subtle-pulse 3.2s ease-in-out infinite;
+}

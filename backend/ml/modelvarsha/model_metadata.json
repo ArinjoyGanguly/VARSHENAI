@@ -1,0 +1,370 @@
+{
+  "project": "VARSHAAI_ML",
+  "generated_at_utc": "2026-12-20T11:32:26.331849+00:00",
+  "random_seed": 42,
+  "datasets": {
+    "district_csv": {
+      "file": "data/raw/rainfall_districtwise_daily_imd.csv",
+      "date_range": "2026-08-19 to 2026-12-15",
+      "rows": 85838,
+      "districts": 728
+    },
+    "gridded_netcdf": {
+      "files": [
+        "data/raw/RF25_ind2021_rfp25.nc",
+        "data/raw/RF25_ind2022_rfp25.nc",
+        "data/raw/RF25_ind2023_rfp25.nc",
+        "data/raw/RF25_ind2024_rfp25.nc",
+        "data/raw/RF25_ind2025_rfp25.nc"
+      ],
+      "date_range": "2021-01-01 to 2025-12-31",
+      "spatial_resolution_deg": 0.25,
+      "valid_land_cells": 4964
+    },
+    "boundary_file": {
+      "file": "data/raw/geoBoundaries-IND-ADM0.geojson",
+      "level": "ADM0 (national only; not used for district aggregation)"
+    }
+  },
+  "models": {
+    "random_forest": {
+      "model_name": "RandomForestRegressor",
+      "artifact_path": "models/random_forest/random_forest_regressor.joblib",
+      "trained_at_utc": "2026-12-20T11:32:26.331849+00:00",
+      "dataset_source": "IMD Gridded 0.25-deg NetCDF (2021-2025)",
+      "features": [
+        "rain_t",
+        "rain_lag1",
+        "rain_lag2",
+        "rain_lag3",
+        "rain_lag7",
+        "roll_mean_3d",
+        "roll_mean_7d",
+        "roll_mean_14d",
+        "roll_mean_30d",
+        "roll_std_7d",
+        "roll_max_7d",
+        "wet_days_7d",
+        "wet_days_30d",
+        "consec_wet_days",
+        "consec_dry_days",
+        "climatology_doy_mean",
+        "rainfall_departure_mm",
+        "spatial_neighbor_mean_t",
+        "spatial_neighbor_max_t",
+        "spatial_neighbor_std_t",
+        "lat",
+        "lon",
+        "doy_sin",
+        "doy_cos",
+        "month_sin",
+        "month_cos",
+        "is_monsoon"
+      ],
+      "target_definition": "target_rain_next_day: next-day (t+1) grid-cell rainfall in mm",
+      "splits": {
+        "train": "2021-01-31 to 2023-12-31",
+        "validation": "2024-01-01 to 2024-12-31",
+        "test": "2025-01-01 to 2025-12-30"
+      },
+      "evaluation_metrics": {
+        "train": {
+          "mae": 3.3558,
+          "rmse": 8.94,
+          "r2": 0.3794,
+          "wet_day_mae": 10.9696,
+          "wet_day_rmse": 19.3349,
+          "heavy_rain_mae": 66.8268,
+          "heavy_rain_rmse": 77.6634
+        },
+        "validation": {
+          "mae": 3.6005,
+          "rmse": 9.9693,
+          "r2": 0.2775,
+          "wet_day_mae": 12.4453,
+          "wet_day_rmse": 22.2573,
+          "heavy_rain_mae": 74.7844,
+          "heavy_rain_rmse": 86.1434
+        },
+        "test": {
+          "mae": 3.7419,
+          "rmse": 9.9705,
+          "r2": 0.2187,
+          "wet_day_mae": 12.31,
+          "wet_day_rmse": 21.3733,
+          "heavy_rain_mae": 77.4308,
+          "heavy_rain_rmse": 85.6424
+        },
+        "test_baselines": {
+          "persistence_rain_t": {
+            "mae": 4.0742,
+            "rmse": 12.1507,
+            "r2": -0.1603,
+            "wet_day_mae": 15.1001,
+            "wet_day_rmse": 24.4554,
+            "heavy_rain_mae": 66.578,
+            "heavy_rain_rmse": 76.8609
+          },
+          "train_climatology": {
+            "mae": 4.2476,
+            "rmse": 10.684,
+            "r2": 0.1029,
+            "wet_day_mae": 12.9749,
+            "wet_day_rmse": 22.6362,
+            "heavy_rain_mae": 83.6298,
+            "heavy_rain_rmse": 91.3038
+          }
+        }
+      }
+    },
+    "xgboost": {
+      "model_name": "XGBRegressor",
+      "artifact_path": "models/xgboost/xgboost_regressor.joblib",
+      "trained_at_utc": "2026-12-20T11:32:26.331849+00:00",
+      "dataset_source": "IMD Gridded 0.25-deg NetCDF (2021-2025)",
+      "features": [
+        "rain_t",
+        "rain_lag1",
+        "rain_lag2",
+        "rain_lag3",
+        "rain_lag7",
+        "roll_mean_3d",
+        "roll_mean_7d",
+        "roll_mean_14d",
+        "roll_mean_30d",
+        "roll_std_7d",
+        "roll_max_7d",
+        "wet_days_7d",
+        "wet_days_30d",
+        "consec_wet_days",
+        "consec_dry_days",
+        "climatology_doy_mean",
+        "rainfall_departure_mm",
+        "spatial_neighbor_mean_t",
+        "spatial_neighbor_max_t",
+        "spatial_neighbor_std_t",
+        "lat",
+        "lon",
+        "doy_sin",
+        "doy_cos",
+        "month_sin",
+        "month_cos",
+        "is_monsoon"
+      ],
+      "target_definition": "target_rain_next_day: next-day (t+1) grid-cell rainfall in mm",
+      "splits": {
+        "train": "2021-01-31 to 2023-12-31",
+        "validation": "2024-01-01 to 2024-12-31",
+        "test": "2025-01-01 to 2025-12-30"
+      },
+      "evaluation_metrics": {
+        "train": {
+          "mae": 3.5011,
+          "rmse": 8.9595,
+          "r2": 0.3767,
+          "wet_day_mae": 11.1,
+          "wet_day_rmse": 19.4681,
+          "heavy_rain_mae": 68.2399,
+          "heavy_rain_rmse": 77.8688
+        },
+        "validation": {
+          "mae": 3.6587,
+          "rmse": 9.996,
+          "r2": 0.2736,
+          "wet_day_mae": 12.4188,
+          "wet_day_rmse": 22.46,
+          "heavy_rain_mae": 76.4014,
+          "heavy_rain_rmse": 87.6881
+        },
+        "test": {
+          "mae": 3.7935,
+          "rmse": 9.9586,
+          "r2": 0.2206,
+          "wet_day_mae": 12.2397,
+          "wet_day_rmse": 21.4567,
+          "heavy_rain_mae": 78.4278,
+          "heavy_rain_rmse": 86.4535
+        }
+      }
+    },
+    "isolation_forest": {
+      "model_name": "IsolationForest",
+      "artifact_path": "models/isolation_forest/isolation_forest_model.joblib",
+      "scaler_path": "models/isolation_forest/isolation_forest_scaler.joblib",
+      "trained_at_utc": "2026-12-20T11:32:26.331849+00:00",
+      "dataset_source": "IMD Gridded 0.25-deg NetCDF Spatio-Temporal Features (2021-2025)",
+      "features": [
+        "rain_t",
+        "roll_mean_7d",
+        "roll_mean_30d",
+        "roll_std_7d",
+        "consec_dry_days",
+        "consec_wet_days",
+        "climatology_doy_mean",
+        "rainfall_departure_mm",
+        "spatial_neighbor_mean_t",
+        "doy_sin",
+        "doy_cos"
+      ],
+      "target_definition": "Unsupervised anomaly score (-1 = anomalous wet/dry/pattern event, +1 = normal)",
+      "evaluation_metrics": {
+        "overall": {
+          "total_observations": 8910380,
+          "total_anomalies": 185461,
+          "anomaly_proportion": 0.02081,
+          "anomaly_pct": 2.081
+        },
+        "by_split": {
+          "train_2021_2023": {
+            "total_observations": 5286660,
+            "anomaly_count": 105734,
+            "anomaly_proportion": 0.02,
+            "anomaly_pct": 2.0
+          },
+          "val_2024": {
+            "total_observations": 1816824,
+            "anomaly_count": 39277,
+            "anomaly_proportion": 0.02162,
+            "anomaly_pct": 2.162
+          },
+          "test_2025": {
+            "total_observations": 1806896,
+            "anomaly_count": 40450,
+            "anomaly_proportion": 0.02239,
+            "anomaly_pct": 2.239
+          }
+        },
+        "category_counts": {
+          "Unusually Heavy Rainfall": 100695,
+          "Abnormal Pattern": 83139,
+          "Unusually Dry Period": 1627
+        },
+        "category_profiles": [
+          {
+            "anomaly_category": "Abnormal Pattern",
+            "count": 83139,
+            "mean_rain_mm": 14.220999717712402,
+            "max_rain_mm": 64.4800033569336,
+            "mean_departure_mm": -9.550000190734863,
+            "mean_consec_dry_days": 26.034000396728516,
+            "mean_consec_wet_days": 10.545999526977539
+          },
+          {
+            "anomaly_category": "Unusually Dry Period",
+            "count": 1627,
+            "mean_rain_mm": 0.01600000075995922,
+            "max_rain_mm": 2.433000087738037,
+            "mean_departure_mm": -5.6620001792907715,
+            "mean_consec_dry_days": 533.8900146484375,
+            "mean_consec_wet_days": 0.0
+          },
+          {
+            "anomaly_category": "Unusually Heavy Rainfall",
+            "count": 100695,
+            "mean_rain_mm": 77.4219970703125,
+            "max_rain_mm": 979.14501953125,
+            "mean_departure_mm": 63.04800033569336,
+            "mean_consec_dry_days": 0.0,
+            "mean_consec_wet_days": 6.0289998054504395
+          }
+        ]
+      }
+    },
+    "kmeans": {
+      "model_name": "KMeans",
+      "artifact_path": "models/kmeans/kmeans_model.joblib",
+      "scaler_path": "models/kmeans/kmeans_scaler.joblib",
+      "trained_at_utc": "2026-12-20T11:32:26.331849+00:00",
+      "dataset_source": "IMD District-wise Daily CSV Profiles (728 Districts, Aug 19 - Dec 15, 2026)",
+      "features": [
+        "mean_daily_actual",
+        "std_daily_actual",
+        "p95_daily_actual",
+        "max_daily_actual",
+        "mean_daily_normal",
+        "mean_departure_mm",
+        "mean_departure_pct_clipped",
+        "wet_day_fraction",
+        "heavy_rain_days",
+        "max_consec_dry_days",
+        "max_consec_wet_days",
+        "late_monsoon_mean_mm",
+        "post_monsoon_mean_mm"
+      ],
+      "target_definition": "Unsupervised clustering of 728 districts into k=3 rainfall regimes",
+      "evaluation_metrics": {
+        "selected_k": 3,
+        "silhouette_score": 0.2921,
+        "davies_bouldin_index": 1.3133,
+        "cluster_profiles": [
+          {
+            "cluster_id": 0,
+            "num_districts": 295,
+            "mean_daily_actual": 3.57,
+            "max_daily_actual": 57.087,
+            "mean_departure_mm": -1.01,
+            "wet_day_fraction": 0.246,
+            "heavy_rain_days": 0.366,
+            "max_consec_dry_days": 30.698,
+            "late_monsoon_mean_mm": 6.558,
+            "post_monsoon_mean_mm": 1.857
+          },
+          {
+            "cluster_id": 1,
+            "num_districts": 321,
+            "mean_daily_actual": 1.302,
+            "max_daily_actual": 34.63,
+            "mean_departure_mm": -1.17,
+            "wet_day_fraction": 0.103,
+            "heavy_rain_days": 0.087,
+            "max_consec_dry_days": 60.368,
+            "late_monsoon_mean_mm": 2.951,
+            "post_monsoon_mean_mm": 0.356
+          },
+          {
+            "cluster_id": 2,
+            "num_districts": 112,
+            "mean_daily_actual": 5.816,
+            "max_daily_actual": 112.903,
+            "mean_departure_mm": 1.929,
+            "wet_day_fraction": 0.254,
+            "heavy_rain_days": 2.214,
+            "max_consec_dry_days": 39.286,
+            "late_monsoon_mean_mm": 12.507,
+            "post_monsoon_mean_mm": 1.98
+          }
+        ]
+      }
+    },
+    "pca": {
+      "model_name": "PCA",
+      "artifact_path": "models/pca/pca_model.joblib",
+      "scaler_path": "models/pca/pca_scaler.joblib",
+      "trained_at_utc": "2026-12-20T11:32:26.331849+00:00",
+      "dataset_source": "IMD Gridded 0.25-deg Daily Land Matrix (1,826 days x 4,964 India land grid cells)",
+      "features": "4,964 valid India 0.25-deg land grid cells",
+      "target_definition": "100 orthogonal spatial-temporal rainfall modes (EOFs)",
+      "evaluation_metrics": {
+        "top_10_explained_variance_ratio": [
+          0.13368,
+          0.04749,
+          0.04537,
+          0.03562,
+          0.02941,
+          0.02472,
+          0.02145,
+          0.02038,
+          0.01914,
+          0.01713
+        ],
+        "cumulative_variance_at_k": {
+          "k_5": 0.29158,
+          "k_10": 0.39439,
+          "k_25": 0.54671,
+          "k_50": 0.6641,
+          "k_100": 0.77883
+        }
+      }
+    }
+  }
+}

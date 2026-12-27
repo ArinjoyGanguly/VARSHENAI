@@ -1,0 +1,87 @@
+{
+  "model_name": "RandomForestRegressor",
+  "dataset": "IMD Gridded 0.25-deg NetCDF (2021-2025)",
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "val_years": [
+    2024
+  ],
+  "test_years": [
+    2025
+  ],
+  "train_rows": 5286660,
+  "val_rows": 1816824,
+  "test_rows": 1806896,
+  "hyperparameters": {
+    "bootstrap": true,
+    "categorical_features": null,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 16,
+    "max_features": 0.6,
+    "max_leaf_nodes": null,
+    "max_samples": 500000,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 20,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 80,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "train_metrics": {
+    "mae": 3.3558,
+    "rmse": 8.94,
+    "r2": 0.3794,
+    "wet_day_mae": 10.9696,
+    "wet_day_rmse": 19.3349,
+    "heavy_rain_mae": 66.8268,
+    "heavy_rain_rmse": 77.6634
+  },
+  "val_metrics": {
+    "mae": 3.6005,
+    "rmse": 9.9693,
+    "r2": 0.2775,
+    "wet_day_mae": 12.4453,
+    "wet_day_rmse": 22.2573,
+    "heavy_rain_mae": 74.7844,
+    "heavy_rain_rmse": 86.1434
+  },
+  "test_metrics": {
+    "mae": 3.7419,
+    "rmse": 9.9705,
+    "r2": 0.2187,
+    "wet_day_mae": 12.31,
+    "wet_day_rmse": 21.3733,
+    "heavy_rain_mae": 77.4308,
+    "heavy_rain_rmse": 85.6424
+  },
+  "test_baselines": {
+    "persistence_rain_t": {
+      "mae": 4.0742,
+      "rmse": 12.1507,
+      "r2": -0.1603,
+      "wet_day_mae": 15.1001,
+      "wet_day_rmse": 24.4554,
+      "heavy_rain_mae": 66.578,
+      "heavy_rain_rmse": 76.8609
+    },
+    "train_climatology": {
+      "mae": 4.2476,
+      "rmse": 10.684,
+      "r2": 0.1029,
+      "wet_day_mae": 12.9749,
+      "wet_day_rmse": 22.6362,
+      "heavy_rain_mae": 83.6298,
+      "heavy_rain_rmse": 91.3038
+    }
+  },
+  "training_seconds": 137.52
+}

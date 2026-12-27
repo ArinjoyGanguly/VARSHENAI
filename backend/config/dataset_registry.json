@@ -1,0 +1,135 @@
+{
+  "platform": "VARSHAAI",
+  "registry_version": "1.0.0",
+  "sources": [
+    {
+      "source_key": "imd_district_csv",
+      "name": "IMD District-Wise Daily Rainfall CSV",
+      "full_name": "India Meteorological Department District-Wise Daily, Weekly, Cumulative & Monthly Rainfall",
+      "provider": "India Meteorological Department (IMD)",
+      "resolution": "District-level administrative units",
+      "temporal_coverage": "Detected dynamically from ingested CSV",
+      "official_url": "https://mausam.imd.gov.in/",
+      "license": "IMD Open Data / Research Attribution",
+      "local_glob": "rainfall_districtwise_daily_imd*.csv",
+      "availability_status": "available",
+      "acquisition_instructions": "Place the IMD district-wise daily CSV file inside backend/data/raw/.",
+      "file_format": "CSV",
+      "effective_status": "available",
+      "detected_files": [
+        {
+          "path": "rainfall_districtwise_daily_imd.csv",
+          "size_bytes": 14339473,
+          "sha256": "c33f7340142e6344ba50ffe12500d6426c7ba0a021e74b05a2482658f3c0f545"
+        }
+      ]
+    },
+    {
+      "source_key": "geoboundaries_ind_adm2",
+      "name": "geoBoundaries India ADM2 District Polygons",
+      "full_name": "geoBoundaries Open Administrative Level 2 (District) & Level 1 (State) Polygons for India",
+      "provider": "geoBoundaries / Pathways Data / lgdirectory.gov.in",
+      "resolution": "Vector Polygons (EPSG:4326)",
+      "temporal_coverage": "2021 Boundary Snapshot (Build Nov 2026)",
+      "official_url": "https://www.geoboundaries.org/",
+      "license": "Open Data Commons Open Database License 1.0 (ODbL)",
+      "local_glob": "boundaries/geoBoundaries-IND-ADM2*.geojson",
+      "availability_status": "available",
+      "acquisition_instructions": "Download via https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/ into backend/data/raw/boundaries/.",
+      "file_format": "GeoJSON",
+      "effective_status": "available",
+      "detected_files": [
+        {
+          "path": "boundaries\\geoBoundaries-IND-ADM2_simplified.geojson",
+          "size_bytes": 7690941,
+          "sha256": "1aee76dd861fb9e04102c0a6f05ff221e0aaf141c9a0fc5f0ebed9e9d96c3700"
+        }
+      ]
+    },
+    {
+      "source_key": "imd_gridded_netcdf",
+      "name": "IMD Historical 0.25\u00b0 Gridded Rainfall (NetCDF)",
+      "full_name": "IMD High Spatial Resolution (0.25\u00b0 \u00d7 0.25\u00b0) Long Period Daily Gridded Rainfall Dataset",
+      "provider": "India Meteorological Department (IMD), Pune",
+      "resolution": "0.25\u00b0 \u00d7 0.25\u00b0 (~25 km)",
+      "temporal_coverage": "1901 \u2013 Present (Yearly NetCDF files)",
+      "official_url": "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html",
+      "license": "IMD Research & Academic Data Terms",
+      "local_glob": "imd_netcdf/*.nc",
+      "availability_status": "manual_required",
+      "acquisition_instructions": "IMD Pune serves yearly NetCDF4 files via interactive web download at https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html. Download desired yearly .nc files (e.g., RF25_ind2023_rfp25.nc) and place them in backend/data/raw/imd_netcdf/.",
+      "file_format": "NetCDF4 (.nc)",
+      "effective_status": "available",
+      "detected_files": [
+        {
+          "path": "imd_netcdf\\RF25_ind2021_rfp25.nc",
+          "size_bytes": 25431832,
+          "sha256": "fb0f291fa7e214a7811023a9309cead67233b6b4e0bfcc5b277643f976f68374"
+        },
+        {
+          "path": "imd_netcdf\\RF25_ind2022_rfp25.nc",
+          "size_bytes": 25431832,
+          "sha256": "83ae0d4e48f3a408eec3b54844476d406faf70928dc13c79f0bd085e3b0224b8"
+        },
+        {
+          "path": "imd_netcdf\\RF25_ind2023_rfp25.nc",
+          "size_bytes": 25431832,
+          "sha256": "1fa0cbcb56769fd3cd2702e36dc3ee1b81b74755b77c7f058c70dfc3afb82831"
+        },
+        {
+          "path": "imd_netcdf\\RF25_ind2024_rfp25.nc",
+          "size_bytes": 25501532,
+          "sha256": "1ef02aeba5694dbb57a6cca23a3c2cc11740affb185137c1eacbeab59893228a"
+        },
+        {
+          "path": "imd_netcdf\\RF25_ind2025_rfp25.nc",
+          "size_bytes": 25431832,
+          "sha256": "7d03cd397ebb1d7209ffae947d3965113643e1f30023cca657f0aa2c800af035"
+        }
+      ]
+    },
+    {
+      "source_key": "chirps",
+      "name": "CHIRPS v3 / v2.0 Gridded Precipitation",
+      "full_name": "Climate Hazards Center InfraRed Precipitation with Station Data",
+      "provider": "UC Santa Barbara Climate Hazards Center (CHC)",
+      "resolution": "0.05\u00b0 \u00d7 0.05\u00b0 (~5.5 km)",
+      "temporal_coverage": "1981 \u2013 Near Real-Time",
+      "official_url": "https://www.chc.ucsb.edu/data",
+      "license": "Public Domain",
+      "local_glob": "chirps/*.nc",
+      "availability_status": "planned",
+      "acquisition_instructions": "Download CHIRPS daily/monthly NetCDF or GeoTIFF files from https://data.chc.ucsb.edu/products/CHIRPS-2.0/ or CHIRPS v3 releases and place them in backend/data/raw/chirps/ (India bounding box or global subset).",
+      "file_format": "NetCDF / GeoTIFF",
+      "effective_status": "available",
+      "detected_files": [
+        {
+          "path": "chirps\\chirps-v3.0.2024.india.monthly.nc",
+          "size_bytes": 12105684,
+          "sha256": "8969940630256070705b4a943220115f2f0947fcc886e7926482cf087f1d9125"
+        },
+        {
+          "path": "chirps\\chirps-v3.0.2025.india.monthly.nc",
+          "size_bytes": 11474052,
+          "sha256": "410d5f04e8b7dbe804bbc92fbbcef0dd03889606caa961fb38fcc7c48892dc27"
+        }
+      ]
+    },
+    {
+      "source_key": "era5_land",
+      "name": "ERA5-Land Hourly / Daily Reanalysis",
+      "full_name": "ECMWF Copernicus C3S ERA5-Land Climate Variables (Precipitation, Temperature, Soil Moisture)",
+      "provider": "ECMWF / Copernicus Climate Change Service",
+      "resolution": "0.1\u00b0 \u00d7 0.1\u00b0 (~9 km)",
+      "temporal_coverage": "1950 \u2013 Present",
+      "official_url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_HOURLY",
+      "license": "Copernicus C3S License",
+      "local_glob": "era5_land/*.nc",
+      "availability_status": "planned",
+      "acquisition_instructions": "Export ERA5-Land NetCDF subsets via Copernicus CDS API (requires CDS API key) or Google Earth Engine (ECMWF/ERA5_LAND/HOURLY) and place .nc files in backend/data/raw/era5_land/.",
+      "file_format": "NetCDF / GRIB",
+      "effective_status": "planned",
+      "detected_files": []
+    }
+  ]
+}

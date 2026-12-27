@@ -1,0 +1,221 @@
+{
+  "source_key": "imd_district_csv",
+  "generated_at_utc": "2026-12-24T07:46:59.567362+00:00",
+  "total_rows": 88019,
+  "valid_rows": 88019,
+  "date_range": {
+    "min": "2026-08-19",
+    "max": "2026-12-18",
+    "invalid_dates": 0
+  },
+  "geography": {
+    "raw_state_count": 39,
+    "canonical_state_count": 37,
+    "district_count": 728
+  },
+  "observation_breakdown": {
+    "missing_observation_count": 1149,
+    "recorded_zero_count": 59449,
+    "extreme_valid_preserved_count": 6,
+    "invalid_measurement_count": 0,
+    "negative_rainfall_count": 0,
+    "impossible_high_count": 0
+  },
+  "duplicates": {
+    "exact_row_duplicates": 0,
+    "district_date_key_duplicates": 0
+  },
+  "temporal_checks": {
+    "chronologically_sorted": true,
+    "feb29_observations": 0,
+    "invalid_leap_year_dates": 0,
+    "districts_with_date_gaps": 728,
+    "max_gap_days": 11
+  },
+  "classification_audit": {
+    "source_category_distribution": {
+      "NR": 58155,
+      "LD": 11536,
+      "LE": 9256,
+      "D": 3925,
+      "N": 2279,
+      "E": 1719,
+      "ND": 1149
+    },
+    "calculated_category_distribution": {
+      "NR": 59449,
+      "LD": 10300,
+      "LE": 8440,
+      "D": 3931,
+      "N": 2368,
+      "ND": 1870,
+      "E": 1661
+    },
+    "source_vs_calculated_differences": 2328
+  },
+  "per_column_nulls": {
+    "state_raw": 0,
+    "district_raw": 0,
+    "date_raw": 0,
+    "daily_actual_mm": 0,
+    "daily_normal_mm": 0,
+    "daily_departure_pct": 1149,
+    "source_daily_category": 0,
+    "week_date_raw": 0,
+    "weekly_actual_mm": 0,
+    "weekly_normal_mm": 0,
+    "weekly_departure_pct": 875,
+    "weekly_category": 0,
+    "cumulative_date_raw": 0,
+    "cumulative_actual_mm": 0,
+    "cumulative_normal_mm": 0,
+    "cumulative_departure_pct": 489,
+    "cumulative_category": 0,
+    "monthly_date_raw": 0,
+    "monthly_actual_mm": 0,
+    "monthly_normal_mm": 0,
+    "monthly_departure_pct": 630,
+    "monthly_category": 0,
+    "state_norm": 0,
+    "state_code": 0,
+    "district_norm": 0,
+    "district_code": 0,
+    "observation_date": 0,
+    "daily_actual_mm_raw": 0,
+    "daily_normal_mm_raw": 0,
+    "weekly_actual_mm_raw": 0,
+    "weekly_normal_mm_raw": 0,
+    "cumulative_actual_mm_raw": 0,
+    "cumulative_normal_mm_raw": 0,
+    "monthly_actual_mm_raw": 0,
+    "monthly_normal_mm_raw": 0,
+    "is_missing": 0,
+    "is_extreme_valid": 0,
+    "is_invalid": 0,
+    "observation_quality_flag": 0,
+    "daily_actual_clean_mm": 1149,
+    "calculated_daily_category": 0
+  },
+  "column_mapping_audit": [
+    {
+      "raw_column": "State",
+      "normalized_token": "state",
+      "canonical_column": "state_raw"
+    },
+    {
+      "raw_column": "District",
+      "normalized_token": "district",
+      "canonical_column": "district_raw"
+    },
+    {
+      "raw_column": "Date",
+      "normalized_token": "date",
+      "canonical_column": "date_raw"
+    },
+    {
+      "raw_column": "Daily Actual",
+      "normalized_token": "daily actual",
+      "canonical_column": "daily_actual_mm"
+    },
+    {
+      "raw_column": "Daily Normal",
+      "normalized_token": "daily normal",
+      "canonical_column": "daily_normal_mm"
+    },
+    {
+      "raw_column": "Daily Departure Per",
+      "normalized_token": "daily departure per",
+      "canonical_column": "daily_departure_pct"
+    },
+    {
+      "raw_column": "Daily Category",
+      "normalized_token": "daily category",
+      "canonical_column": "source_daily_category"
+    },
+    {
+      "raw_column": "Week Date",
+      "normalized_token": "week date",
+      "canonical_column": "week_date_raw"
+    },
+    {
+      "raw_column": "Weekly \nActual",
+      "normalized_token": "weekly actual",
+      "canonical_column": "weekly_actual_mm"
+    },
+    {
+      "raw_column": "Weekly Normal",
+      "normalized_token": "weekly normal",
+      "canonical_column": "weekly_normal_mm"
+    },
+    {
+      "raw_column": "Weekly Departure Per",
+      "normalized_token": "weekly departure per",
+      "canonical_column": "weekly_departure_pct"
+    },
+    {
+      "raw_column": "Weekly Category",
+      "normalized_token": "weekly category",
+      "canonical_column": "weekly_category"
+    },
+    {
+      "raw_column": "Cumulative Date",
+      "normalized_token": "cumulative date",
+      "canonical_column": "cumulative_date_raw"
+    },
+    {
+      "raw_column": "Cumulative Actual",
+      "normalized_token": "cumulative actual",
+      "canonical_column": "cumulative_actual_mm"
+    },
+    {
+      "raw_column": "Cumulative Normal",
+      "normalized_token": "cumulative normal",
+      "canonical_column": "cumulative_normal_mm"
+    },
+    {
+      "raw_column": "Cumulative Departue Per",
+      "normalized_token": "cumulative departue per",
+      "canonical_column": "cumulative_departure_pct"
+    },
+    {
+      "raw_column": "Cumulative \nCategory",
+      "normalized_token": "cumulative category",
+      "canonical_column": "cumulative_category"
+    },
+    {
+      "raw_column": "Monthly Date",
+      "normalized_token": "monthly date",
+      "canonical_column": "monthly_date_raw"
+    },
+    {
+      "raw_column": "Monthly Acutual",
+      "normalized_token": "monthly acutual",
+      "canonical_column": "monthly_actual_mm"
+    },
+    {
+      "raw_column": "Monthly Normal",
+      "normalized_token": "monthly normal",
+      "canonical_column": "monthly_normal_mm"
+    },
+    {
+      "raw_column": "Monthly \nDeparture Per",
+      "normalized_token": "monthly departure per",
+      "canonical_column": "monthly_departure_pct"
+    },
+    {
+      "raw_column": "Monthly Category",
+      "normalized_token": "monthly category",
+      "canonical_column": "monthly_category"
+    }
+  ],
+  "numeric_conversion_failures": {
+    "daily_actual_mm": 0,
+    "daily_normal_mm": 0,
+    "weekly_actual_mm": 0,
+    "weekly_normal_mm": 0,
+    "cumulative_actual_mm": 0,
+    "cumulative_normal_mm": 0,
+    "monthly_actual_mm": 0,
+    "monthly_normal_mm": 0
+  }
+}

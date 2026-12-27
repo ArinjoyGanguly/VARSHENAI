@@ -1,0 +1,4 @@
+cluster_id,num_districts,mean_daily_actual,max_daily_actual,mean_departure_mm,wet_day_fraction,heavy_rain_days,max_consec_dry_days,late_monsoon_mean_mm,post_monsoon_mean_mm
+0,295,3.57,57.087,-1.01,0.246,0.366,30.698,6.558,1.857
+1,321,1.302,34.63,-1.17,0.103,0.087,60.368,2.951,0.356
+2,112,5.816,112.903,1.929,0.254,2.214,39.286,12.507,1.98

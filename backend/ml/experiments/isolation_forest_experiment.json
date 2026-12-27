@@ -1,0 +1,129 @@
+{
+  "model_key": "isolation_forest",
+  "model_version": "iforest-v1-20261220",
+  "algorithm": "IsolationForest",
+  "dataset_version": "sha256:feb8ba8432b4",
+  "feature_columns": [
+    "daily_actual_clean_mm",
+    "daily_normal_mm",
+    "annual_running_mean_mm",
+    "annual_running_std_mm",
+    "cumulative_season_mm",
+    "rolling_7d_mm",
+    "rolling_30d_mm",
+    "departure_pct",
+    "consecutive_dry_days",
+    "month",
+    "season_code"
+  ],
+  "trained_at_utc": "2026-12-20T12:03:10.313894+00:00",
+  "periods": {
+    "train": "2021-01-01 to 2023-12-31",
+    "validation": "2023-12-31 (excl) to 2024-12-31",
+    "test": "2024-12-31 (excl) to 2026-12-15"
+  },
+  "model_parameters": {
+    "bootstrap": false,
+    "contamination": 0.05,
+    "max_features": 1.0,
+    "max_samples": 2048,
+    "n_estimators": 150,
+    "n_jobs": 1,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "metrics": {
+    "selected_contamination": 0.05,
+    "tuning_trials": [
+      {
+        "contamination": 0.01,
+        "val_anomaly_rate": 0.0107,
+        "val_heavy_rain_gte_64_5mm_capture_rate": 0.476,
+        "val_normal_day_flag_rate": 0.026,
+        "selection_criterion": 0.4363
+      },
+      {
+        "contamination": 0.02,
+        "val_anomaly_rate": 0.0201,
+        "val_heavy_rain_gte_64_5mm_capture_rate": 0.645,
+        "val_normal_day_flag_rate": 0.0458,
+        "selection_criterion": 0.5762
+      },
+      {
+        "contamination": 0.03,
+        "val_anomaly_rate": 0.0294,
+        "val_heavy_rain_gte_64_5mm_capture_rate": 0.7782,
+        "val_normal_day_flag_rate": 0.0608,
+        "selection_criterion": 0.6865
+      },
+      {
+        "contamination": 0.05,
+        "val_anomaly_rate": 0.0483,
+        "val_heavy_rain_gte_64_5mm_capture_rate": 0.9222,
+        "val_normal_day_flag_rate": 0.0834,
+        "selection_criterion": 0.7955
+      }
+    ],
+    "splits": {
+      "train": {
+        "sample_count": 728173,
+        "flagged_anomalies": 36409,
+        "anomaly_rate_pct": 5.0,
+        "mean_decision_score": 0.0857,
+        "heavy_rain_gte_64_5mm_count": 3888,
+        "heavy_rain_capture_rate_pct": 98.28,
+        "extreme_rain_gte_204_5mm_count": 112,
+        "extreme_rain_capture_rate_pct": 100.0
+      },
+      "validation": {
+        "sample_count": 243390,
+        "flagged_anomalies": 11760,
+        "anomaly_rate_pct": 4.83,
+        "mean_decision_score": 0.085,
+        "heavy_rain_gte_64_5mm_count": 1479,
+        "heavy_rain_capture_rate_pct": 92.22,
+        "extreme_rain_gte_204_5mm_count": 40,
+        "extreme_rain_capture_rate_pct": 100.0
+      },
+      "test": {
+        "sample_count": 327443,
+        "flagged_anomalies": 15787,
+        "anomaly_rate_pct": 4.82,
+        "mean_decision_score": 0.0822,
+        "heavy_rain_gte_64_5mm_count": 1642,
+        "heavy_rain_capture_rate_pct": 92.27,
+        "extreme_rain_gte_204_5mm_count": 19,
+        "extreme_rain_capture_rate_pct": 100.0
+      }
+    },
+    "seasonal_comparison": {
+      "Post-Monsoon": {
+        "observations": 359733,
+        "flagged_anomalies": 17433,
+        "anomaly_rate_pct": 4.85,
+        "mean_observed_mm_when_flagged": 15.24
+      },
+      "Pre-Monsoon": {
+        "observations": 305900,
+        "flagged_anomalies": 7173,
+        "anomaly_rate_pct": 2.34,
+        "mean_observed_mm_when_flagged": 22.58
+      },
+      "SW Monsoon": {
+        "observations": 436533,
+        "flagged_anomalies": 32906,
+        "anomaly_rate_pct": 7.54,
+        "mean_observed_mm_when_flagged": 30.94
+      },
+      "Winter": {
+        "observations": 196840,
+        "flagged_anomalies": 6444,
+        "anomaly_rate_pct": 3.27,
+        "mean_observed_mm_when_flagged": 8.54
+      }
+    },
+    "disclaimer": "Unsupervised anomaly detection identifies statistical feature deviations and does not automatically establish flood or drought disaster risk."
+  },
+  "artifact_location": "C:\\Users\\User\\OneDrive\\Desktop\\VARSHEN\\backend\\ml\\artifacts\\isolation_forest"
+}
